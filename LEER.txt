@@ -1,0 +1,30 @@
+CuetoRacing | Proyecto de Simulación
+
+Alumno: Diego Alberto Cueto Duque
+Grupo: S4C
+Institución: Instituto Tecnológico de Tuxtla Gutiérrez
+
+Requisitos para compilar
+Antes de compilar necesitas tener instalado:
+CMake 3.16 o superior — https://cmake.org/download/
+SFML 2.6 (vc17 64-bit) — https://www.sfml-dev.org/download.php
+
+Cómo compilar
+Descarga SFML 2.6.x para Visual C++ 17 (64-bit) desde https://www.sfml-dev.org/download.php
+Descomprime y renombra la carpeta a `SFML-2.6`
+Coloca la carpeta `SFML-2.6` dentro de la carpeta raíz del proyecto:
+
+RacingGame/
+ --SFML-2.6/      ← aquí
+ --src/
+ --include/
+ --assets/
+ --...
+
+Para Visual Studio Code
+Extensión C/C++ de Microsoft en VS Code
+Extensión CMake Tools en VS Code
+CMake instalado en el sistema
+SFML 2.6 descargada y colocada en la carpeta del proyecto
+
+Abrir la carpeta preferentemente en Visual Studio
